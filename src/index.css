@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+@import "tailwindcss";
+:root {
+    color-scheme: light;
+    --primary-color: #E87C3E;
+    --white-color: #ffffff;
+    --black-color: #000000;
+    --dark-color: #191A15;
+    --para-color: #666666;
+    --input-color: #DFDFDF;
+}
+@theme {
+  --color-primary: #E87C3E;
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-dark: #191A15;
+  --color-para: #666666;
+  --color-input: #DFDFDF;
+  --color-danger: #e7000b;
+  --radius-2:8px;
+  --radius-4:14px;
+	--text-12: 12px;
+	--text-13: 13px;
+	--text-14: 14px;
+	--text-15: 15px;
+	--text-16: 16px;
+	--text-17: 17px;
+	--text-18: 18px;
+	--text-19: 19px;
+	--text-20: 20px;
+	--text-24: 24px;
+	--text-28: 28px;
+	--width-110: 110px;
+	--width-128: 128px;
+	--width-256: 256px;
+	--width-42: 42px;
+	--height-42: 42px;
+	--height-50: 50px;
+	--height-110: 110px;
+	--spacing-14: 14px;
+	--spacing-256: 256px;
+  --shadow-stats: 8px 8px 16px 0px rgba(0,0,0,0.04);
+}
+html {
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  @apply overflow-x-hidden bg-[#ffffff] text-black;
+}
+
+body.no-scroll {
+  overflow: hidden;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none; /* Firefox */
+}
+/* button,
+input,
+textarea,
+select {
+  font: inherit;
+} */
+
+.otp-input input {
+  border-radius: 1rem;
+  border: 1px solid #d9d9d9;
+  background: transparent;
+  color: #0f172a;
+  font-size: 1.25rem;
+  text-align: center;
+  height: 3.5rem;
+  width: 3.5rem;
+}
+
+.otp-input input:focus {
+  outline: none;
+  border-color: #11939B;
+  box-shadow: 0 0 0 4px rgba(17, 147, 155, 0.12);
+}
